@@ -1,0 +1,3 @@
+# Innovate Inc. User Portal API
+
+A secure Express.js backend application that combines user registration, email/password authentication, and third-party login through GitHub OAuth. The API allows authenticated users to create, view, update, and delete their personal bookmarks through RESTful endpoints. Authentication and authorization middleware protect user accounts and private data by ensuring users can only access and manage their own records.
